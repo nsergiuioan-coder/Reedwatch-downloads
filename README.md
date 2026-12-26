@@ -1,6 +1,6 @@
 # Reedwatch · Kingdoms of the Tide
 
-**[Download the Windows game · 46 MB](https://github.com/nsergiuioan-coder/Reedwatch-downloads/releases/download/v2.0.0-k3/Reedwatch-Kingdoms-K3.zip)**
+**[Download the Windows game · 46 MB](https://github.com/nsergiuioan-coder/Reedwatch-downloads/releases/download/v2.0.0-k3/Reedwatch-Kingdoms-K3.zip?download=1)**
 
 Build an island kingdom, grow its harvests, survive winter and send your first trade ship overseas.
 
