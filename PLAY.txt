@@ -1,0 +1,83 @@
+REEDWATCH    /    KINGDOMS OF THE TIDE                        Windows x64
+Kingdoms campaign   /   K3
+
+Extract the whole ZIP. Run Reedwatch.exe beside assets. Choose New kingdom
+to start with six settlers or Visit a kingdom to take over three populated
+islands with mills, quarries, roads, ports, waterworks and a dragon yard.
+Visits leave your saves alone until you choose to save them in a slot.
+
+THE FIRST YEAR
+Select an ivory province or keep the gold one. Pick a people and a mode.
+Begin, then place a Hall on grass near trees and flat ground.
+A forester brings in timber. A farm produces food outside winter. Carriers
+take the harvest to storage and fill home pantries. A mill consumes timber
+to make planks. Build a tower to cover the exposed approach. A crew must
+reach each site. A spare pair of hands is worth more than a vacant post.
+
+Each resident eats every 60 ticks. Winter closes the ford after tick 599.
+Check the homes on BOTH banks. Bridge the crossing with planks or stock a
+local Store and leave carriers nearby. Crews carry two planks per bridge
+section, then work for 13 ticks on the bank or a completed span. Budget
+six crowns per section. Winter raiders attack from the east.
+Protect your Hall. Crews need one timber and three crowns per repair.
+After the charter, carriers deliver fuel from late summer. Open Supplies
+to delay pickups until autumn and keep wood free longer. Each cold home
+eats one extra food at every meal. New settlers avoid it. Markets serve
+nearby warm, fed residents once each. Three different foods on the table
+double a household's spending. High taxes erode morale.
+
+THE WORLD
+Z opens your council. Drag the globe, select a region or choose a court.
+A connected Store or Harbor opens shipping. Buy and sell lots, commission
+repeating voyages, send envoys, form alliances, or visit another kingdom.
+Each of the 24 regions has its own terrain. Colonization needs a charter,
+a working port, 165 crowns, 16 free food and six timber. Both settlements
+keep running. Trade with the other courts or ferry supplies between towns.
+To win the Sea Crown, earn a charter and grow to 200 people, two provinces,
+six paid foreign shipments delivered and two allies. Keep playing after.
+If a ruler demands tribute, click the countdown to open the Council.
+
+In an unclaimed region, compare a sheltered smokehouse coast with a local
+industry. Their landing charts show the actual terrain and six sites. A
+commissioned port pays two crowns and takes goods at each seasonal turn.
+Its starting cargo lasts a few batches. Imports keep the workshop going.
+Choose Provinces to govern a town or suspend work. Three deliveries of
+locally made goods home cut travel time a quarter in both directions.
+After the charter, four lots stored or shipped in the past year attract
+a summer raider to an industrial port. Patrol the coast or build defenses.
+
+Trade sets a reserve for standing exports. Standard keeps three food per
+resident, heating fuel plus six logs and two planks. Winter keeps five
+food each, fuel plus twelve logs and four planks. Free lifts those extra
+reserves. Repeat orders wait for free cargo and funds. One-time orders
+always use ordinary free stock. To barter, give one spice for up to six
+grain from a foreign port. Both ports commit immediately. Grain arrives
+no earlier than next season. The foreign court protects its own meals.
+At a Banquet hall, sponsor four consecutive feasts through Chronicle to
+earn Patron of the Seasons. Check the actual pantry before committing.
+
+Treasury shows wages, tax, supplies, defense and research. Supplies shows
+recent production, losses, trade, free stock and a spring forecast. Select
+a problem to center the building. In autumn, plant seed for the next year,
+sell grain or hold for winter. Store surplus or it will gradually spoil.
+On the crowns row, Made includes dues and local earnings. Used includes
+wages and works. In and Out track foreign and domestic shipping payments.
+
+CONTROLS
+WASD or middle drag   Pan          Q / E           Turn
+Wheel                 Zoom         N / O / End     Hall / region / district
+Tab                   All plans    R / F           Rotate / copy plan
+Left mouse            Select or place. Drag roads, walls and bridges.
+Right mouse           Finish tool  Ctrl+Z          Undo before time advances
+1 to 9                Build shortcuts              C     Fell trees
+I                     Inspect      T / X           Repair / dismantle
+P / J                 People / jobs                L     Journal
+V / M                 Supply / map                 Z     Globe and economy
+Space                 Run / pause  F1 / F2 / F3    1x / 2x / 5x
+F5 / F9               Save / load  Esc             Clear tool / menu
+F8 / F10 / F12         Timing / hide interface / photograph
+
+SAVES
+This expansion uses %LOCALAPPDATA%\Reedwatch\Kingdoms, separate from the
+Winter Ford edition. Autosave runs every 20 seconds when changed and at
+each change of season. The Options menu has recovery and display settings.
